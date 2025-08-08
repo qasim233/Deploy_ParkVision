@@ -1,0 +1,14 @@
+Flask==3.1.1
+flask-cors==6.0.1
+gunicorn==20.1.0
+opencv-python-headless==4.12.0.88
+numpy==2.2.6
+pillow==11.3.0
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.3.163
+ultralytics-thop==2.0.14
+shapely==2.1.1
+requests==2.28.0
+pyinstaller==6.15.0
+pandas==2.3.1

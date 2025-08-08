@@ -1,0 +1,2 @@
+username,email,password_hash,role,permissions
+qasim,qasim@gmail.com,e826d49d6d4c437ba1274193f38439f088ed6b2fa0711a4bcd66c8c3f94cfde4,viewer,['view']
